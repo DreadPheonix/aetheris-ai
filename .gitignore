@@ -1,0 +1,64 @@
+# Python & Virtual Environments
+venv/
+.venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Local Databases, RAG & Personal Memory Data
+memory_db/
+memory_db_backup*/
+chroma/
+chroma_db/
+.chroma/
+mem0/
+.mem0/
+*.db
+*.sqlite
+*.sqlite3
+uploads/
+documents/
+*.wav
+*.mp3
+*.webm
+*.ogg
+*.m4a
+
+# AI Models & Large Binaries
+*.gguf
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+models/
+llama.cpp/
+bin/
+
+# Secrets & Local Configs
+.env
+.env.local
+.env.*
+!.env.example
+*.key
+*.pem
+*credentials*.json
+
+# Reports / Generated Docs (local)
+AI_COMPANION_PROJECT_REPORT.*
+NOVA_COMPLETE_PROJECT_REPORT.pdf
+
+# Logs, OS & IDE Files
+*.log
+logs/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+node_modules/
